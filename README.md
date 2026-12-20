@@ -423,15 +423,5 @@ Something else? Ask in [Discussions](https://github.com/tarpetos/mimvox/discussi
 | [Performance](docs/performance.md) | Measured speed, training time and similarity scores |
 | [Test of the licence mark](docs/mark-test.md) | How well the licence number in the sound survives copies, and what breaks it |
 | [Engine protocol](docs/protocol/README.md) | The app <-> engine protocol |
-| [DISCLAIMER.md](DISCLAIMER.md) | Consent and responsibility |
-| [COMMERCIAL-LICENSE.md](COMMERCIAL-LICENSE.md) | The licence for paid work |
-| [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) | Licences of the software and models used |
 | [CHANGELOG.md](CHANGELOG.md) | What changed |
 
-## License
-
-Copyright 2026 [tarpetos](https://github.com/tarpetos). All rights reserved except as granted by the license.
-
-The source code is available under the [PolyForm Noncommercial License 1.0.0](LICENSE.md): you may use, change and share it
-for any **non-commercial** purpose (personal use, study, research, hobby projects, and use by charities, schools and
-public institutions). 
