@@ -114,12 +114,6 @@ PyTorch, so everything would run on the processor, and nobody has tried them.
   people (phone scams, fake voice messages, fake endorsements), to harass, defame or mislead anyone, to bypass voice
   identification, or to produce content that is illegal where you or the listener live. If you publish generated
   speech, say that it is synthetic where the law or common decency expects it.
-- **Non-commercial use, unless you have a licence.** Mimvox is free for personal, non-commercial use. For paid work
-  there is a [commercial licence](https://hevlich.com/mimvox/commercial). It covers what you make in Commercial
-  mode, which leaves out the OmniVoice voice model
-  ([CC BY-NC 4.0](THIRD_PARTY_NOTICES.md#omnivoice-code-apache-20-model-weights-cc-by-nc-40), because of its training
-  data), voices designed with it, and exact Ukrainian word stress. So you need another voice model there, such as
-  ZONOS3-Mini (2.7 GB).
 - **Follow your local law.** Rules on biometric data, voice rights, deepfakes and synthetic media differ by country and
   state. You alone decide how you use the app and you are responsible for complying with them.
 - **Not legal advice.** The full text is in [DISCLAIMER.md](DISCLAIMER.md). Third-party licences are listed in
@@ -440,10 +434,4 @@ Copyright 2026 [tarpetos](https://github.com/tarpetos). All rights reserved exce
 
 The source code is available under the [PolyForm Noncommercial License 1.0.0](LICENSE.md): you may use, change and share it
 for any **non-commercial** purpose (personal use, study, research, hobby projects, and use by charities, schools and
-public institutions). **Paid work made with the app needs the [commercial licence](COMMERCIAL-LICENSE.md)**: $29 + VAT
-once, no expiry, [sold here](https://hevlich.com/mimvox/commercial). It does not cover commercial use of the source
-code; ask the author about that. Contributions are accepted under the terms in [CONTRIBUTING.md](CONTRIBUTING.md).
-
-Third-party components and the models setup downloads keep their own licences: see
-[THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). Responsible use: [DISCLAIMER.md](DISCLAIMER.md). Questions and bug
-reports: open an issue on the project's GitHub page.
+public institutions). 
